@@ -1,7 +1,5 @@
 # Latent-Weather Scenario Generator for Stochastic Maritime Inventory Routing
 
-https://zenodo.org/badge/1350855336.svg
-
 Companion code for:
 
 > Cifuentes-Lobos, D., Pradenas, L., Parada, V. (2026). *A Latent-Weather Scenario Generation Methodology for Stochastic Maritime Inventory Routing with Hybrid-Electric Vessels.* CLAIO 2026, Lecture Notes in Operations Research, Springer.
